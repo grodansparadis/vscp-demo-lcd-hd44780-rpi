@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - Formated (253d7ee)
 - Added copyright info to files (5b097ed)
 - Added some defines (a056152)
